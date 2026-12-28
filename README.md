@@ -13,7 +13,7 @@
   <a href="mailto:contact@akshaybajpai.com"><b>contact@akshaybajpai.com</b></a>
 </p>
 
-<p align="center"><sub>Last updated <!-- updated:start -->11 November 2026<!-- updated:end -->. Every plate below is re-issued daily.</sub></p>
+<p align="center"><sub>Last updated <!-- updated:start -->27 December 2026<!-- updated:end -->. Every plate below is re-issued daily.</sub></p>
 
 <br>
 
@@ -189,7 +189,7 @@ What the work was and what it changed, without letterheads or dates. Two of thes
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/schedule.svg">
-  <img src="assets/light/schedule.svg" width="100%" alt="Schedule of materials, sheet A-102: 352 items across 14 disciplines, every tool from every repository and engagement, each with how many places use it. A wall section stacks one hatched stratum per discipline. A tracer walks through six projects, AURIXA, ReBo, FlowState, shelf, DADM and KeepMeAwake, lighting every material each one uses and filling each stratum to its share. The plain-text copy is just below.">
+  <img src="assets/light/schedule.svg" width="100%" alt="Schedule of materials, sheet A-102: 358 items across 14 disciplines, every tool from every repository and engagement, each with how many places use it. A wall section stacks one hatched stratum per discipline. A tracer walks through six projects, AURIXA, ReBo, FlowState, shelf, DADM and KeepMeAwake, lighting every material each one uses and filling each stratum to its share. The plain-text copy is just below.">
 </picture>
 
 <details>
@@ -199,7 +199,7 @@ What the work was and what it changed, without letterheads or dates. Two of thes
 <!-- schedule:start -->
 - **Leadership & practice.** Technical leadership, Building engineering teams, Client & stakeholder ownership, Product strategy & roadmaps, Executive & C-suite readouts, Scope negotiation, Release governance & UAT, Forward-deployed engineering, System architecture, Design docs & specs, Architecture decision records, Runbooks & operations, Security policy & threat modelling, Multi-tenant SaaS design, Air-gapped delivery, LLM evals & cost engineering, Resource & inference budgets, Cross-platform release pipelines, Changelogs & semver, Conventional commits, Handoff notes, Agentic dev workflows, UX writing in plain words, Brand & visual design
 - **Languages.** TypeScript, Python, JavaScript, C#, Rust, SQL, Bash, HTML & CSS, SCSS, Cypher, HCL, Google Apps Script
-- **Frontend & UI.** React, Next.js, Angular, Astro, Svelte 5, Vite, Create React App, Tailwind CSS, Sass, Bootstrap, Radix UI, shadcn/ui, React Aria, Framer Motion, TanStack Query, Zustand, React Router, RxJS, Storybook, Lucide, Quill, Swiper, remark / rehype, Transloco i18n, View Transitions API, JSON-LD / schema.org, Satori, resvg, cmdk, CodeMirror, Sonner, Liquid Glass (SVG lensing)
+- **Frontend & UI.** React, Next.js, Angular, Astro, Svelte 5, Vite, Create React App, Tailwind CSS, Sass, Bootstrap, Radix UI, shadcn/ui, React Aria, Framer Motion, TanStack Query, Zustand, React Router, RxJS, Storybook, Lucide, Quill, Swiper, remark / rehype, Transloco i18n, View Transitions API, JSON-LD / schema.org, Satori, resvg, cmdk, CodeMirror, Sonner, Liquid Glass (SVG lensing), three.js / WebGL
 - **Charts & dataviz.** Recharts, Observable Plot, uPlot, Apache ECharts, Charts.css, Matplotlib, Seaborn, Plotly
 - **Backend & APIs.** Node.js, Fastify, NestJS, Express, FastAPI, Starlette, Flask, Uvicorn, Gunicorn, ASP.NET Core, .NET 8 / 10, Socket.IO, WebSockets, SignalR, Server-sent events, AG-UI event stream, OpenAPI / Swagger, Zod, Pydantic, class-validator, Joi, JWT, OpenID Connect, ASP.NET Identity, Argon2, bcrypt, Helmet, Rate limiting, BullMQ, Hangfire, APScheduler, Lease-based job queue, node-cron, Polly, AutoMapper, Multer, Axios / httpx, aiohttp, Flurl, reqwest, tokio, serde, thiserror, parking_lot, chrono
 - **AI & LLM systems.** OpenAI API, Anthropic Claude, Google Gemini, Ollama, LM Studio, Pydantic AI, OpenRouter, LangChain, RAG pipelines, Text-to-SQL agents, MCP servers, LLM guardrails, Prompt & schema contracts, Model cascades, Prompt caching, pydantic-evals, Arize Phoenix, sentence-transformers, fastembed, FAISS, BM25, Reciprocal rank fusion, Weaviate, tiktoken, natural / compromise NLP, fuzzy matching, faster-whisper, Vosk, SpeechBrain, Piper TTS, edge-tts, pyttsx3
@@ -209,7 +209,7 @@ What the work was and what it changed, without letterheads or dates. Two of thes
 - **Infrastructure & delivery.** Docker, Docker Compose, Kubernetes, Helm, Terraform, Ansible, AWS, Amazon EKS, Amazon RDS, ElastiCache, Amazon ECR, VPC networking, vSphere, Nginx, GitHub Actions, Dependabot, GitHub Pages, GitHub Releases, Signed auto-updates, NSIS & DMG installers, Relocatable Python runtime, Docker Buildx, crane, Turborepo, pnpm workspaces, npm workspaces, uv, Make, Air-gapped, zero-trust deploys
 - **Observability & security.** Prometheus, Grafana, Loki & Promtail, OpenTelemetry, Arize Phoenix tracing, Pino, Winston, Loguru, Serilog, tracing (Rust), TracePulse (my own), Trivy, oauth2-proxy, OS credential store (keyring), Content Security Policy, Secret & PII detection, CodeQL / SARIF, SonarAnalyzer, Codecov, Husky & lint-staged, commitlint, pre-commit, AES-GCM / ring, rustls, cryptography (py), SHA-2 / HMAC, Data Protection API
 - **Testing & code quality.** Vitest, Jest, pytest, pytest-asyncio, Playwright, Selenium, Testing Library, jsdom, Supertest, xUnit, NSubstitute, BenchmarkDotNet, criterion (Rust), cargo test, Clippy (pedantic), rustfmt, svelte-check, Golden-set evals, Metamorphic SQL probes, Karma, ESLint, typescript-eslint, Prettier, Ruff, Black, mypy, Pylint, flake8, markdownlint, Storybook a11y
-- **Desktop, edge & automation.** Tauri 2, Electron, electron-vite, electron-builder, System tray & menu bar apps, Win32 power requests, IOKit / Core Foundation, Global hotkeys, PySide6 / Qt, Tkinter, Streamlit, NiceGUI, Rust edge agent, sysinfo, Windows API (Rust), Playwright automation, Selenium scraping, BeautifulSoup / lxml, Cheerio, HtmlAgilityPack, SurveyCTO, ngrok
+- **Desktop, edge & automation.** Tauri 2, Electron, electron-vite, electron-builder, System tray & menu bar apps, Win32 power requests, IOKit / Core Foundation, Global hotkeys, PySide6 / Qt, Tkinter, Streamlit, NiceGUI, Rust edge agent, sysinfo, Windows API (Rust), Playwright automation, Selenium scraping, BeautifulSoup / lxml, Cheerio, HtmlAgilityPack, SurveyCTO, ngrok, OBD-II & ELM327 adapters, UDS & CAN diagnostics, Bluetooth LE (bleak), Serial ports (pyserial), Terminal UI (Rich)
 - **Integrations & services.** Twilio, WhatsApp & Instagram channels, Nodemailer, MailKit, Google Sheets API, Google Calendar, Apps Script / clasp, Naukri.com automation, OpenGraph & sitemaps, Webhooks
 <!-- schedule:end -->
 

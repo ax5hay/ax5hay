@@ -98,10 +98,11 @@
      "KeepMeAwake",
      "MirrorState",
      "akshay-medha-wedding-2026",
+     "dipstick",
      "rebo",
      "shelf"
     ],
-    "n": 8
+    "n": 9
    },
    {
     "name": "Architecture decision records",
@@ -109,9 +110,10 @@
      "FlowState",
      "KeepMeAwake",
      "MirrorState",
+     "dipstick",
      "shelf"
     ],
-    "n": 4
+    "n": 5
    },
    {
     "name": "Runbooks & operations",
@@ -130,10 +132,11 @@
      "DADM-Aiximius",
      "FlowState",
      "KeepMeAwake",
+     "dipstick",
      "rebo",
      "shelf"
     ],
-    "n": 5
+    "n": 6
    },
    {
     "name": "Multi-tenant SaaS design",
@@ -181,9 +184,10 @@
      "DADM-Aiximius",
      "FlowState",
      "KeepMeAwake",
-     "OCR-LLM-DIST"
+     "OCR-LLM-DIST",
+     "dipstick"
     ],
-    "n": 4
+    "n": 5
    },
    {
     "name": "Conventional commits",
@@ -218,9 +222,10 @@
     "name": "UX writing in plain words",
     "repos": [
      "KeepMeAwake",
+     "dipstick",
      "rebo"
     ],
-    "n": 2
+    "n": 3
    },
    {
     "name": "Brand & visual design",
@@ -276,10 +281,11 @@
      "Stock-Market-Prediction-GRU",
      "TracePulse",
      "Vigilix",
+     "dipstick",
      "rebo",
      "shelf"
     ],
-    "n": 18
+    "n": 19
    },
    {
     "name": "JavaScript",
@@ -290,10 +296,11 @@
      "aiximius.com",
      "akshay-medha-wedding-2026",
      "akshaybajpai.com",
+     "dipstick",
      "ew-dashboard",
      "medhathapliyal.site"
     ],
-    "n": 8
+    "n": 9
    },
    {
     "name": "C#",
@@ -359,12 +366,13 @@
      "ai-automation-main",
      "aiximius.com",
      "akshaybajpai.com",
+     "dipstick",
      "ew-dashboard",
      "medhathapliyal.site",
      "rebo",
      "shelf"
     ],
-    "n": 17
+    "n": 18
    },
    {
     "name": "SCSS",
@@ -683,6 +691,13 @@
      "rebo"
     ],
     "n": 1
+   },
+   {
+    "name": "three.js / WebGL",
+    "repos": [
+     "dipstick"
+    ],
+    "n": 1
    }
   ]
  },
@@ -893,9 +908,10 @@
      "AURIXA",
      "JobSlave",
      "OCR-LLM-DIST",
+     "dipstick",
      "rebo"
     ],
-    "n": 4
+    "n": 5
    },
    {
     "name": "AG-UI event stream",
@@ -2210,11 +2226,12 @@
      "TracePulse",
      "Vigilix",
      "akshaybajpai.com",
+     "dipstick",
      "medhathapliyal.site",
      "rebo",
      "shelf"
     ],
-    "n": 11
+    "n": 12
    },
    {
     "name": "Dependabot",
@@ -2316,9 +2333,10 @@
     "name": "uv",
     "repos": [
      "AURIXA",
+     "dipstick",
      "rebo"
     ],
-    "n": 2
+    "n": 3
    },
    {
     "name": "Make",
@@ -2579,9 +2597,10 @@
      "OCR-LLM-DIST",
      "RestroScraper-PY",
      "Vigilix",
+     "dipstick",
      "rebo"
     ],
-    "n": 7
+    "n": 8
    },
    {
     "name": "pytest-asyncio",
@@ -2755,9 +2774,10 @@
      "DADM-Aiximius",
      "FlowState",
      "Vigilix",
+     "dipstick",
      "rebo"
     ],
-    "n": 4
+    "n": 5
    },
    {
     "name": "Black",
@@ -2770,9 +2790,10 @@
    {
     "name": "mypy",
     "repos": [
-     "OCR-LLM-DIST"
+     "OCR-LLM-DIST",
+     "dipstick"
     ],
-    "n": 1
+    "n": 2
    },
    {
     "name": "Pylint",
@@ -2964,6 +2985,41 @@
     "name": "ngrok",
     "repos": [
      "OCR-LLM-DIST"
+    ],
+    "n": 1
+   },
+   {
+    "name": "OBD-II & ELM327 adapters",
+    "repos": [
+     "dipstick"
+    ],
+    "n": 1
+   },
+   {
+    "name": "UDS & CAN diagnostics",
+    "repos": [
+     "dipstick"
+    ],
+    "n": 1
+   },
+   {
+    "name": "Bluetooth LE (bleak)",
+    "repos": [
+     "dipstick"
+    ],
+    "n": 1
+   },
+   {
+    "name": "Serial ports (pyserial)",
+    "repos": [
+     "dipstick"
+    ],
+    "n": 1
+   },
+   {
+    "name": "Terminal UI (Rich)",
+    "repos": [
+     "dipstick"
     ],
     "n": 1
    }
